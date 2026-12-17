@@ -1,21 +1,21 @@
 {
   "platforms": {
     "darwin-arm64": {
-      "hash": "sha512-SOyMTgtPbr5Ik2nzmWV+c4/ZuI+ijK7I77P0cutKaCesax+3Iz7F5k4TpzRlhZ8osskC/yd5LWZOsesgDBVang==",
-      "url": "https://registry.npmjs.org/@anthropic-ai/claude-code-darwin-arm64/-/claude-code-darwin-arm64-2.1.351.tgz"
+      "hash": "sha512-nFQT/8DKTi9isnACGbYzaaeokR9BlgUmVHGpw+f7XINBPtgTz4SBthcPH2wiHWDoTVOSIoC+NsBmTarVZvi2bA==",
+      "url": "https://registry.npmjs.org/@anthropic-ai/claude-code-darwin-arm64/-/claude-code-darwin-arm64-2.1.352.tgz"
     },
     "darwin-x64": {
-      "hash": "sha512-X3XZKS2ZLl2sfmeivvdtb4NPb8QLRpM2dVCmu5RtX6QdMcuKZoalZuKYP+HkOhcpniVnITYHA+njEaKaoyeJPw==",
-      "url": "https://registry.npmjs.org/@anthropic-ai/claude-code-darwin-x64/-/claude-code-darwin-x64-2.1.351.tgz"
+      "hash": "sha512-ZN5ys1kvL3ysgHumEdwsZTvChLmmwQb2ENRE9o0I0hFPp/lom4IJ/AAfG/yVjIR3MHjTW2p4ScWSVKZ/vT/Ukw==",
+      "url": "https://registry.npmjs.org/@anthropic-ai/claude-code-darwin-x64/-/claude-code-darwin-x64-2.1.352.tgz"
     },
     "linux-arm64": {
-      "hash": "sha512-E0JLEgXPxeqVIukwT7PzRnecYDAErfQ+O8ScNRjJY2FfH4j6b2/b+OaT3vrPasIL6IoX4iWPb79de8OQtZMagQ==",
-      "url": "https://registry.npmjs.org/@anthropic-ai/claude-code-linux-arm64/-/claude-code-linux-arm64-2.1.351.tgz"
+      "hash": "sha512-O81z5EDWzCrJ6dHF53qDSODrD3Y2wnX2LkNanvryS9e3kkXXYQHiX4kdUQEgDz5ajDT/+sL1XZSpiw7nBIt7EQ==",
+      "url": "https://registry.npmjs.org/@anthropic-ai/claude-code-linux-arm64/-/claude-code-linux-arm64-2.1.352.tgz"
     },
     "linux-x64": {
-      "hash": "sha512-/P3ZLAFSDDfeEs2Uo3HSZ/g1RPOdNJ4Jl5n+aGNiFbvDyazzBlUj7AP+CX876oRwCgfTugSvRz5AG74gL7JdYg==",
-      "url": "https://registry.npmjs.org/@anthropic-ai/claude-code-linux-x64/-/claude-code-linux-x64-2.1.351.tgz"
+      "hash": "sha512-vQxyky4iTGbBPk9U8I4LGM7TR7M2pqfxhuMtGp5naZCjBB6nPeCOs61EgMmPrcGwq89/Q9EjNnOV9U1rCVWzBQ==",
+      "url": "https://registry.npmjs.org/@anthropic-ai/claude-code-linux-x64/-/claude-code-linux-x64-2.1.352.tgz"
     }
   },
-  "version": "2.1.351"
+  "version": "2.1.352"
 }
